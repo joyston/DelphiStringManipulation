@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2025 10 03 07:31:57.096,=C:\Users\ASUS\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025 10 03 07:33:00.823,C:\Users\ASUS\Documents\Embarcadero\Studio\Projects\StringManipulation\ReverseSentence\Main.dfm=C:\Users\ASUS\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025 10 03 07:33:00.823,C:\Users\ASUS\Documents\Embarcadero\Studio\Projects\StringManipulation\ReverseSentence\Main.pas=C:\Users\ASUS\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025 10 03 07:56:18.142,C:\Users\ASUS\Documents\Embarcadero\Studio\Projects\StringManipulation\ReverseSentence\ReverseSentence.dproj=C:\Users\ASUS\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
