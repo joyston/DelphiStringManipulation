@@ -31,14 +31,19 @@ end;
 
 var
   userInput: String;
-
+  vDictionary: TDictionary<char, Integer>;
+  key: Char;
 begin
   try
     { TODO -oUser -cConsole Main : Insert code here }
 
-    Writeln('Enter the String:');
+    Write('Enter the String:');
     Readln(userInput);
-
+    vDictionary := DisectString(userInput);
+    for key in vDictionary.Keys do
+    begin
+      Write(key + ': ' + InttoStr(vDictionary.Items[key]) + ' ');
+    end;
     Readln;
   except
     on E: Exception do
